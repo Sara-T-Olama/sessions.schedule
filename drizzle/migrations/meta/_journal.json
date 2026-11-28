@@ -1,0 +1,97 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1792577379246,
+      "tag": "0000_migration",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1792640004795,
+      "tag": "0001_weekly_sessions_and_saved_platform_colors",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1793037430715,
+      "tag": "0002_booking_requests_emergency_contacts_whatsapp_inbox",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1793622319838,
+      "tag": "0003_per_day_breaks",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1793622819940,
+      "tag": "0004_time_off",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1793790357491,
+      "tag": "0005_tuesday_evening_break_1830",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1793791684923,
+      "tag": "0006_day_start_0800",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1793791999448,
+      "tag": "0007_teacher_ignores_breaks",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1793865050480,
+      "tag": "0008_day_start_0750",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1793865239308,
+      "tag": "0009_whatsapp_ai_assistant",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1795008130019,
+      "tag": "0010_restrict_time_off_reads",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1795845371660,
+      "tag": "0011_sync_public_availability_with_saved_time_off",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1795845475801,
+      "tag": "0012_restore_teacher_booking_review_and_recheck_availability",
+      "breakpoints": true
+    }
+  ]
+}
