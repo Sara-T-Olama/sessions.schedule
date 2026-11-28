@@ -1,0 +1,20 @@
+# Application updates
+- [x] Fix saved time-off precedence, calendar refreshes and public booking validation; verify Tuesday and cross-view updates.
+- [x] Default prayer sound to on with an off control; use Abdul Basit's Azan and a five-minute session-end Allahu Akbar reminder.
+- [ ] Add public booking requests for 60/90/120 minutes and one/two/academic-year weeks with conflict validation.
+- [ ] Add persistent, dismissible teacher notifications and request review.
+- [ ] Add required emergency WhatsApp contact and declined-request dismissal.
+- [ ] Connect automatic WhatsApp decision replies and verify delivery callbacks.
+- [ ] Add daily Sheikh Zayed prayer reminders, shifted to five minutes before a conflicting lesson ends.
+- [x] Start availability at 7:50 AM.
+- [x] Add WhatsApp AI assistant (worksheets as PDF, homework correction, booking questions).
+- [ ] Verify booking, request review, privacy, prayer timing and mobile layouts.
+- [x] Disable registration and retain existing admin-only access.
+- [x] Add weekly recurring sessions with an inclusive end date.
+- [x] Add saved custom platforms with permanent, unique badge colors.
+- [x] Apply light rose, gold, and rustic copper in both themes.
+- [x] Verify security, session flows, platform persistence, and themes.
+- [x] Add teacher-only looping audio alarm 10 minutes before sessions, dismissed only via Stop Alarm.
+- [x] Add and verify three public availability week tabs with unchanged daily detail, timezone conversion, and privacy.
+- [x] Add prominent Eng. Sara T Olama branding to the public schedule and teacher dashboard.- [x] Pin the current session at the top of the teacher dashboard, larger than other sessions.
+- [x] Clicking an open teacher slot offers permanent or date-range time off, synced to both calendars.
